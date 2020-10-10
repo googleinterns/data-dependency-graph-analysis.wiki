@@ -67,7 +67,7 @@ Here we get all the cycles in a graph, count them, save to a file. We also visua
 
 We count different elements in groups, and visualise density. You can observe that most collections have up to 5 elements.
 
-<img src="https://user-images.githubusercontent.com/24677652/95658386-b8135380-0b22-11eb-878b-ebb83ecd2061.png" height="400">
+<img src="https://user-images.githubusercontent.com/24677652/95658386-b8135380-0b22-11eb-878b-ebb83ecd2061.png">
 
 
 ### Anomaly detection
